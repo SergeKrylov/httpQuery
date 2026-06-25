@@ -44,4 +44,7 @@ captures/
 *.rar
 
 ### Gradle ###
-!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar.gigaide/
+target/
+.gigaide/
+target/
